@@ -56,7 +56,7 @@ header .b{margin-top:16px;width:min(100%,340px)}
 <h1>نروي الحكايات لأنفسنا لكي نعيش</h1>
 <p>نحكي لكم قصصًا وروايات بطريقتنا</p>
 <p class="when"><i></i>كل خميس، ٩ مساءً بتوقيت السعودية</p><br>
-<a class="b f" href="https://www.youtube.com/@hakaabooks"><svg width="26" height="20" viewBox="0 0 26 20" aria-hidden="true"><rect width="26" height="19" rx="5" fill="#2A6C70"/><path d="M10 5l8 4.5-8 4.5z" fill="#F3EFE3"/></svg>شاهد القناة على يوتيوب</a>
+<a class="b f" href="https://www.youtube.com/@hakkaabooks"><svg width="26" height="20" viewBox="0 0 26 20" aria-hidden="true"><rect width="26" height="19" rx="5" fill="#2A6C70"/><path d="M10 5l8 4.5-8 4.5z" fill="#F3EFE3"/></svg>شاهد القناة على يوتيوب</a>
 </div></div></div></header>
 <style>
 #new{position:relative;margin-top:34px;overflow:clip}
@@ -90,13 +90,15 @@ footer h2{font-size:28px;color:#7a1d1c}footer p{font-size:16px;margin-top:22px;c
 <p>المجلة ملف PDF مجاني. إن لم يبدأ التحميل، فافتح الصفحة في متصفح جوالك.</p></div></footer>
 <script>{
 // يظهر كل عدد وحده الساعة ٩ مساءً بتوقيت الرياض في يوم حلقته
-const F='https://github.com/hakkaabooks/majalla/releases/download/v1/Hakkaa-',CH='https://www.youtube.com/@hakaabooks';
+const F='https://github.com/hakkaabooks/majalla/releases/download/v1/Hakkaa-',NEW=document.documentElement.classList.contains('n'),CH='https://www.youtube.com/@'+(NEW?'hakkaabooks':'hakaabooks');
 const I=[
 {n:'١',k:'Neruda',t:'ساعي بريد نيرودا',by:'رواية أنطونيو سكارميتا',q:'لمن تعود الكلمة بعد أن تُقال؟',d:'2026-12-24',v:'Cls1pxevHoM'},
 {n:'٢',k:'Funes',t:'فونيس',by:'قصة خورخي لويس بورخيس',q:'ماذا يبقى منك لو لم تنسَ شيئًا؟',d:'2026-12-28',v:'ybBZCqREd3A'},
 {n:'٣',k:'Oblomov',t:'أبلوموف',by:'رواية إيفان غونتشاروف',q:'ما الجسر الذي تؤجّل عبوره؟',d:'2026-12-31',v:'RZhPdxPwlC8'},
 {n:'٤',k:'Tigers',t:'النمور في اليوم العاشر',by:'قصة زكريا تامر',q:'متى قلتَ «نعم» لأول مرة؟',d:'2027-01-07',v:'PMpUqDTGgAg'},
 {n:'٥',k:'Demian',t:'دميان',by:'رواية هرمان هسه',q:'أي وجهٍ ترسمه كل ليلة؟',d:'2027-01-14'}];
+// اليوزر الموحد @hakkaabooks من ١ يناير ٨:٤٥ مساءً. تيك توك يتبدل يدويًا بعد ١٨ يناير
+if(NEW)for(const [o,n] of [['hakkaa.stories','hakkaabooks'],['hakkaa_stories','hakkaabooks']])document.querySelectorAll('footer a[href*="/'+o+'"]').forEach(a=>a.href=a.href.replace(o,n));
 const T=x=>Date.parse(x.d+'T21:00:00+03:00'),now=Date.now(),$=i=>document.getElementById(i);
 const out=I.filter(x=>T(x)<=now),nx=I.find(x=>T(x)>now),L=out.at(-1)||I[0];
 const img=x=>`<img class="cv" src="${x.k.toLowerCase()}${x.k=='Tigers'&&document.documentElement.classList.contains('n')?'-n':''}.webp" width="720" height="1022" alt="غلاف مجلة حكّاء، ${x.t}">`;
