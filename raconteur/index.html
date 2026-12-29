@@ -43,7 +43,7 @@ footer{background:var(--fg);color:var(--dk)}footer .w{padding-block:38px 46px;di
 const F='https://github.com/hakkaabooks/majalla/releases/download/v1/Raconteur-',CH='https://www.youtube.com/@TheRaconteurTales';
 const I=[
 {n:1,k:'nose',p:'01-The-Nose',t:'The Nose',by:'a story by Nikolai Gogol',q:'What do you keep under the handkerchief?',d:'2027-01-01',v:'CEHd9P7qBRQ'},
-{n:2,k:'metamorphosis',p:'02-The-Metamorphosis',t:'The Metamorphosis',by:'a story by Franz Kafka',q:'Who at your table has lost the taste?',d:'2027-01-08',v:''}];
+{n:2,k:'oblomov',p:'02-Oblomov',t:'Oblomov',by:'a novel by Ivan Goncharov',q:'Which bridge are you putting off?',d:'2027-01-08',v:'4X_wyQIbTFE'}];
 const T=x=>Date.parse(x.d+'T21:00:00+03:00'),now=Date.now(),$=i=>document.getElementById(i),out=I.filter(x=>T(x)<=now),nx=I.find(x=>T(x)>now),L=out.at(-1);
 const img=x=>`<img class="cv" src="${x.k}.webp" width="720" height="1020" alt="Cover of issue ${x.n}, ${x.t}">`,when=x=>new Intl.DateTimeFormat('en',{weekday:'long',day:'numeric',month:'long',hour:'numeric',minute:'2-digit'}).format(T(x));
 const S=L||nx;
