@@ -51,4 +51,4 @@ $('new').innerHTML=`<div class="w">${img(S)}<div><p class="no">${L?'Issue '+S.n:
 if(L&&nx&&T(nx)-now<8*864e5){const s=$('next');s.hidden=false;s.innerHTML=`<div class="w">${img(nx)}<div><p class="no">Next</p><h3>${nx.t}</h3><p>${when(nx)}, your local time</p></div></div>`}
 const O=out.slice(0,-1).reverse();if(O.length){const s=$('old');s.hidden=false;s.innerHTML='<h2>Earlier issues</h2><div>'+O.map(x=>`<a href="${F+x.p}.pdf">${img(x)}<b>${x.t}</b><span>Download issue ${x.n}</span></a>`).join('')+'</div>'}
 document.querySelectorAll('.wd').forEach((w,i)=>{if(i<out.length)setTimeout(()=>w.classList.add('on'),500+i*350)});
-}</script></body></html>
+}</script><script data-goatcounter="https://hakkaabooks.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script></body></html>

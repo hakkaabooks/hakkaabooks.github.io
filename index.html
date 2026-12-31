@@ -107,4 +107,4 @@ $('new').innerHTML=`<div class="w">${img(L)}<div><p class="no">العدد ${L.n}
 if(nx&&T(nx)-now<7*864e5){const s=$('next');s.hidden=false;s.innerHTML=`<div class="w">${img(nx)}<div><p class="no">العدد القادم</p><h3>${nx.t}</h3><p>${new Intl.DateTimeFormat('ar-SA-u-ca-gregory-nu-arab',{weekday:'long',day:'numeric',month:'long',timeZone:'Asia/Riyadh'}).format(T(nx))}، ٩ مساءً</p></div></div>`}
 const O=out.slice(0,-1).reverse();
 if(O.length){const s=$('old');s.hidden=false;s.innerHTML='<h2>الأعداد السابقة</h2><div>'+O.map(x=>`<a href="${pdf(x)}">${img(x)}<b>${x.t}</b><span>حمّل العدد ${x.n}</span></a>`).join('')+'</div>'}
-}</script></body></html>
+}</script><script data-goatcounter="https://hakkaabooks.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script></body></html>
